@@ -1,0 +1,101 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+env/
+venv/
+.venv/
+classifyenv/
+.conda/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Git and version control
+.git/
+.gitignore
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Data and model files (since they're in Azure Blob Storage)
+data/
+*.csv
+*.xlsx
+*.xls
+*.json
+models/
+*.bin
+*.safetensors
+*.pkl
+*.joblib
+
+# Log files
+*.log
+logs/
+.pytest_cache/
+
+# Coverage and testing
+.coverage
+htmlcov/
+.tox/
+
+# Documentation
+README.md
+*.md
+docs/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment variables (if you have any)
+.env
+.env.local
+
+# Images (like your screenshots)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Azure specific (if you have local config files)
+.azure/
+azure.json
+
+# PyTorch specific
+*.pth
+*.pt
+
+# Streamlit cache
+.streamlit/
+
+# Docker
+.dockerignore
+docker-compose.yml
+docker-compose.yaml
+
+# Deployment files that shouldn't be in container
+deployment.yaml
+deploy.sh
+*.sh
