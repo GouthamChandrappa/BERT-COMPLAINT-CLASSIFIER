@@ -28,6 +28,10 @@ def parse_arguments():
                         help='Proportion of data to use for testing')
     parser.add_argument('--output', type=str, default='predictions.csv',
                         help='Output file path for predictions')
+    parser.add_argument('seed', type=int, default=42, 
+                        help = 'random seed for reproducibility')
+    parser.add_arguement('devcie', type=str, default='gpu',
+                         help='Device to use for training and inferencing processes.')
     
     return parser.parse_args()
 
